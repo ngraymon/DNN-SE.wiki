@@ -1,2 +1,3 @@
-Welcome to the jumping wiki!
-Here is the possible [paper](https://dl.acm.org/doi/10.1145/3450626.3459817)
+The two versions of the paper:
+* [arXiv](https://arxiv.org/abs/1909.02487)
+* [peer-reviewed ](https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.2.033429)
